@@ -9,6 +9,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 ### AI Coding Agents
 
 <details>
+<summary><strong>aether</strong> - Open source AI coding agent with TUI, headless, and ACP server modes</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://aether-agent.io
+- **Usage**: `nix run github:numtide/llm-agents.nix#aether -- --help`
+- **Nix**: [packages/aether/package.nix](packages/aether/package.nix)
+
+</details>
+<details>
 <summary><strong>amp</strong> - CLI for Amp, an agentic coding tool in research preview from Sourcegraph</summary>
 
 - **Source**: binary
@@ -87,6 +97,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 - **Homepage**: https://claude.ai
 - **Usage**: `nix run github:numtide/llm-agents.nix#claude-desktop -- --help`
 - **Nix**: [packages/claude-desktop/package.nix](packages/claude-desktop/package.nix)
+
+</details>
+<details>
+<summary><strong>claurst</strong> - Multi-provider terminal coding agent written in Rust</summary>
+
+- **Source**: source
+- **License**: GPL-3.0-only
+- **Homepage**: https://github.com/Kuberwastaken/claurst
+- **Usage**: `nix run github:numtide/llm-agents.nix#claurst -- --help`
+- **Nix**: [packages/claurst/package.nix](packages/claurst/package.nix)
 
 </details>
 <details>
@@ -1938,6 +1958,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>cliproxy-rs</strong> - Local proxy exposing DeepSeek, GLM, Kimi, OpenRouter and more to Codex CLI and Claude Code, CLIProxyAPI-compatible</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://github.com/vayungodara/cliproxy-rs
+- **Usage**: `nix run github:numtide/llm-agents.nix#cliproxy-rs -- --help`
+- **Nix**: [packages/cliproxy-rs/package.nix](packages/cliproxy-rs/package.nix)
+
+</details>
+<details>
 <summary><strong>codex-auth</strong> - CLI tool for switching Codex accounts</summary>
 
 - **Source**: source
@@ -2035,6 +2065,26 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 - **Homepage**: https://kitesurf.dev/
 - **Usage**: `nix run github:numtide/llm-agents.nix#kitesurf -- --help`
 - **Nix**: [packages/kitesurf/package.nix](packages/kitesurf/package.nix)
+
+</details>
+<details>
+<summary><strong>magpie</strong> - Local gateway that routes any coding agent to any model provider, as a menu bar app</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://usemagpie.ai
+- **Usage**: `nix run github:numtide/llm-agents.nix#magpie -- --help`
+- **Nix**: [packages/magpie/package.nix](packages/magpie/package.nix)
+
+</details>
+<details>
+<summary><strong>magpie-cli</strong> - Local gateway that routes any coding agent to any model provider (terminal-only build)</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://usemagpie.ai
+- **Usage**: `nix run github:numtide/llm-agents.nix#magpie-cli -- --help`
+- **Nix**: [packages/magpie-cli/package.nix](packages/magpie-cli/package.nix)
 
 </details>
 <details>
