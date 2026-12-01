@@ -9,6 +9,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 ### AI Coding Agents
 
 <details>
+<summary><strong>aether</strong> - Open source AI coding agent with TUI, headless, and ACP server modes</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://aether-agent.io
+- **Usage**: `nix run github:numtide/llm-agents.nix#aether -- --help`
+- **Nix**: [packages/aether/package.nix](packages/aether/package.nix)
+
+</details>
+<details>
 <summary><strong>amp</strong> - CLI for Amp, an agentic coding tool in research preview from Sourcegraph</summary>
 
 - **Source**: binary
