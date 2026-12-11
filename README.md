@@ -241,6 +241,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>freehand</strong> - Agent harness that leaves decisions and context management to the model</summary>
+
+- **Source**: source
+- **License**: MIT
+- **Homepage**: https://microsoft.github.io/FreeHand/
+- **Usage**: `nix run github:numtide/llm-agents.nix#freehand -- --help`
+- **Nix**: [packages/freehand/package.nix](packages/freehand/package.nix)
+
+</details>
+<details>
 <summary><strong>fx</strong> - Tiny, open, embeddable, native coding agent</summary>
 
 - **Source**: source
