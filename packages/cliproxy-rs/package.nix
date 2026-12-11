@@ -14,7 +14,7 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "cliproxy-rs";
-  version = "0.4.4";
+  version = "0.4.6";
 
   src = fetchFromGitHub {
     owner = "vayungodara";
@@ -25,7 +25,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     postFetch = ''
       rm -r $out/ui/dist $out/ui/dist-panel
     '';
-    hash = "sha256-11F//XnpRO0AJdmxRex8Vbd523iJrQd9UvqyCpHtf3M=";
+    hash = "sha256-H5rGFHzLj8B2X31tXzVxOF/hx53/X8z0au2cMuWanL4=";
   };
 
   npmRoot = "ui";
@@ -35,7 +35,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     hash = "sha256-wTHSAyxEMcCFUtoDOJ8qASiPOemWo8pIiijA7Do8bKY=";
   };
 
-  cargoHash = "sha256-VUH6AtTAHXhgnEGtRzvOEUf0jXhq63/FMYztJy6a/Jc=";
+  cargoHash = "sha256-3Rfh0S3U1Gd6LYn2sDIfvmMueIRKI5xI/OkTTnP82fo=";
 
   cargoBuildFlags = [
     "--package"
