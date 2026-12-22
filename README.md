@@ -90,6 +90,16 @@ Nix packages for AI coding agents and development tools. Automatically updated d
 
 </details>
 <details>
+<summary><strong>claurst</strong> - Multi-provider terminal coding agent written in Rust</summary>
+
+- **Source**: source
+- **License**: GPL-3.0-only
+- **Homepage**: https://github.com/Kuberwastaken/claurst
+- **Usage**: `nix run github:numtide/llm-agents.nix#claurst -- --help`
+- **Nix**: [packages/claurst/package.nix](packages/claurst/package.nix)
+
+</details>
+<details>
 <summary><strong>claw-code</strong> - Claude Code rewrite CLI built from the official claw-code Rust workspace</summary>
 
 - **Source**: source
